@@ -1,0 +1,48 @@
+{
+  "name": "land-planner",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "license": "GPL-3.0-only",
+  "author": "The Hustle House",
+  "description": "Plans plotted colonies on a piece of land: plots, roads, gardens and facilities, in 3D, checked against Indian state rules.",
+  "keywords": [
+    "land-planning",
+    "urban-planning",
+    "site-planning",
+    "plot-layout",
+    "colony",
+    "india",
+    "dwg",
+    "dxf",
+    "threejs",
+    "real-estate"
+  ],
+  "engines": {
+    "node": ">=20.19"
+  },
+  "scripts": {
+    "dev": "node server/index.mjs --dev",
+    "build": "node build.mjs",
+    "start": "node server/index.mjs",
+    "test": "node --test",
+    "test:quick": "node --test test/server.test.mjs test/io.test.mjs test/io-samples.test.mjs test/heat-field.test.mjs test/usage-profiles.test.mjs test/walk.test.mjs test/walk-route.test.mjs",
+    "samples": "node src/io/tools/make-samples.mjs"
+  },
+  "dependencies": {
+    "@mlightcad/libredwg-web": "^0.9.17",
+    "clipper-lib": "^6.4.2",
+    "cloudinary": "^2.12.0",
+    "mongodb": "^8.0.0",
+    "three": "^0.187.0"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/thh-wrkspc/Land-Planner.git"
+  },
+  "bugs": "https://github.com/thh-wrkspc/Land-Planner/issues",
+  "homepage": "https://github.com/thh-wrkspc/Land-Planner#readme"
+}

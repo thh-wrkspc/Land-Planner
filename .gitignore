@@ -1,0 +1,14 @@
+node_modules/
+# settings and keys
+.env
+.env.*
+!.env.example
+# made by npm run build
+public/dist/
+public/wasm/
+# real drawings do not belong in the repo: they are somebody's land
+*.dwg
+/private/
+*.log
+.DS_Store
+Thumbs.db

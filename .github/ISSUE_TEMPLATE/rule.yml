@@ -1,0 +1,16 @@
+name: A rule is wrong or missing
+description: Correct a number or add a state
+labels: [rules]
+body:
+  - type: input
+    id: state
+    attributes: { label: State }
+    validations: { required: true }
+  - type: textarea
+    id: rule
+    attributes: { label: What is right, description: "Name and number of the rule, and the correct value" }
+    validations: { required: true }
+  - type: input
+    id: source
+    attributes: { label: Link to the text, description: "An official copy if possible, and the date of the text" }
+    validations: { required: true }

@@ -1,0 +1,578 @@
+  0
+SECTION
+  2
+HEADER
+  9
+$ACADVER
+  1
+AC1015
+  9
+$DWGCODEPAGE
+  3
+ANSI_1252
+  9
+$INSUNITS
+ 70
+6
+  9
+$MEASUREMENT
+ 70
+1
+  0
+ENDSEC
+  0
+SECTION
+  2
+TABLES
+  0
+TABLE
+  2
+LAYER
+ 70
+6
+  0
+LAYER
+  5
+110
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+0
+ 70
+0
+ 62
+7
+  6
+CONTINUOUS
+  0
+LAYER
+  5
+111
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+SITE_BOUNDARY
+ 70
+0
+ 62
+1
+  6
+CONTINUOUS
+  0
+LAYER
+  5
+112
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+BORDER
+ 70
+0
+ 62
+8
+  6
+CONTINUOUS
+  0
+LAYER
+  5
+113
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+EXISTING ROAD
+ 70
+0
+ 62
+2
+  6
+CONTINUOUS
+  0
+LAYER
+  5
+114
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+ANNOTATION
+ 70
+0
+ 62
+7
+  6
+CONTINUOUS
+  0
+LAYER
+  5
+115
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+NORTH
+ 70
+0
+ 62
+7
+  6
+CONTINUOUS
+  0
+ENDTAB
+  0
+ENDSEC
+  0
+SECTION
+  2
+ENTITIES
+  0
+LWPOLYLINE
+  5
+100
+100
+AcDbEntity
+  8
+BORDER
+100
+AcDbPolyline
+ 90
+4
+ 70
+1
+ 43
+0.0
+ 10
+-63.6000
+ 20
+-59.0000
+ 10
+218.4200
+ 20
+-59.0000
+ 10
+218.4200
+ 20
+199.4300
+ 10
+-63.6000
+ 20
+199.4300
+  0
+LWPOLYLINE
+  5
+101
+100
+AcDbEntity
+  8
+SITE_BOUNDARY
+100
+AcDbPolyline
+ 90
+16
+ 70
+1
+ 43
+0.0
+ 10
+0.0000
+ 20
+0.0000
+ 10
+55.7700
+ 20
+-2.7000
+ 10
+57.5700
+ 20
+26.9900
+ 10
+89.9500
+ 20
+30.5800
+ 10
+93.5500
+ 20
+-5.4000
+ 10
+136.7300
+ 20
+-9.0000
+ 10
+140.3300
+ 20
+34.1800
+ 10
+107.9400
+ 20
+46.7800
+ 10
+106.1500
+ 20
+68.3600
+ 10
+148.4200
+ 20
+75.5600
+ 10
+143.9300
+ 20
+139.4300
+ 10
+16.1900
+ 20
+134.9300
+ 10
+7.2000
+ 20
+79.1600
+ 10
+30.5800
+ 20
+66.5700
+ 10
+26.9900
+ 20
+39.5800
+ 10
+-3.6000
+ 20
+30.5800
+  0
+LWPOLYLINE
+  5
+102
+100
+AcDbEntity
+  8
+EXISTING ROAD
+100
+AcDbPolyline
+ 90
+3
+ 70
+0
+ 43
+0.0
+ 10
+-19.6000
+ 20
+157.4300
+ 10
+-19.6000
+ 20
+11.0000
+ 10
+-13.6000
+ 20
+-19.0000
+  0
+LWPOLYLINE
+  5
+103
+100
+AcDbEntity
+  8
+EXISTING ROAD
+100
+AcDbPolyline
+ 90
+3
+ 70
+0
+ 43
+0.0
+ 10
+-23.6000
+ 20
+153.4300
+ 10
+158.4200
+ 20
+153.4300
+ 10
+178.4200
+ 20
+149.4300
+  0
+LWPOLYLINE
+  5
+104
+100
+AcDbEntity
+  8
+EXISTING ROAD
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 43
+0.0
+ 10
+-7.6000
+ 20
+141.4300
+ 10
+153.4200
+ 20
+141.4300
+  0
+TEXT
+  5
+105
+100
+AcDbEntity
+  8
+ANNOTATION
+100
+AcDbText
+ 10
+-22.6000
+ 20
+65.2150
+ 30
+0.0
+ 40
+2.5
+  1
+12 M WIDE ROAD
+ 50
+90
+100
+AcDbText
+  0
+TEXT
+  5
+106
+100
+AcDbEntity
+  8
+ANNOTATION
+100
+AcDbText
+ 10
+42.4100
+ 20
+156.4300
+ 30
+0.0
+ 40
+2.5
+  1
+EXISTING ROAD 18.0M
+100
+AcDbText
+  0
+TEXT
+  5
+107
+100
+AcDbEntity
+  8
+ANNOTATION
+100
+AcDbText
+ 10
+1.4000
+ 20
+167.4300
+ 30
+0.0
+ 40
+3
+  1
+SITE AREA = 4.0 ACRES (16187 SQ.M)
+100
+AcDbText
+  0
+TEXT
+  5
+108
+100
+AcDbEntity
+  8
+ANNOTATION
+100
+AcDbText
+ 10
+1.4000
+ 20
+177.4300
+ 30
+0.0
+ 40
+2.5
+  1
+PLOT SIZES: 30'x50' & 40'x60'
+100
+AcDbText
+  0
+TEXT
+  5
+109
+100
+AcDbEntity
+  8
+ANNOTATION
+100
+AcDbText
+ 10
+1.4000
+ 20
+183.4300
+ 30
+0.0
+ 40
+2.5
+  1
+9.14 X 15.24 M PLOTS
+100
+AcDbText
+  0
+TEXT
+  5
+10A
+100
+AcDbEntity
+  8
+ANNOTATION
+100
+AcDbText
+ 10
+78.4200
+ 20
+135.4300
+ 30
+0.0
+ 40
+2.5
+  1
+MAIN GATE / ENTRY
+100
+AcDbText
+  0
+MTEXT
+  5
+10B
+100
+AcDbEntity
+  8
+ANNOTATION
+100
+AcDbMText
+ 10
+108.4200
+ 20
+1.0000
+ 30
+0.0
+ 40
+2.5
+ 41
+60
+ 71
+1
+  1
+{\fArial|b1;SURVEY NO. 45/2}\PVILLAGE: SAMPLEPUR\PNORTH SIDE: 18 M ROAD
+  0
+LINE
+  5
+10C
+100
+AcDbEntity
+  8
+NORTH
+100
+AcDbLine
+ 10
+188.4200
+ 20
+99.4300
+ 30
+0.0
+ 11
+188.4200
+ 21
+124.4300
+ 31
+0.0
+  0
+LINE
+  5
+10D
+100
+AcDbEntity
+  8
+NORTH
+100
+AcDbLine
+ 10
+188.4200
+ 20
+124.4300
+ 30
+0.0
+ 11
+185.4200
+ 21
+117.4300
+ 31
+0.0
+  0
+LINE
+  5
+10E
+100
+AcDbEntity
+  8
+NORTH
+100
+AcDbLine
+ 10
+188.4200
+ 20
+124.4300
+ 30
+0.0
+ 11
+191.4200
+ 21
+117.4300
+ 31
+0.0
+  0
+TEXT
+  5
+10F
+100
+AcDbEntity
+  8
+NORTH
+100
+AcDbText
+ 10
+186.9200
+ 20
+129.4300
+ 30
+0.0
+ 40
+4
+  1
+N
+100
+AcDbText
+  0
+ENDSEC
+  0
+EOF

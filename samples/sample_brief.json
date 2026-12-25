@@ -1,0 +1,178 @@
+{
+ "site": {
+  "outer": [
+   [
+    0,
+    0
+   ],
+   [
+    148,
+    -9
+   ],
+   [
+    262,
+    -14
+   ],
+   [
+    318,
+    30
+   ],
+   [
+    309,
+    118
+   ],
+   [
+    304,
+    186
+   ],
+   [
+    252,
+    292
+   ],
+   [
+    170,
+    309
+   ],
+   [
+    96,
+    318
+   ],
+   [
+    -8,
+    238
+   ],
+   [
+    -15,
+    170
+   ],
+   [
+    -22,
+    110
+   ]
+  ],
+  "holes": []
+ },
+ "entry": {},
+ "roadSideEdges": [
+  0,
+  1
+ ],
+ "entryCount": 0,
+ "entries": [],
+ "plotTypes": [
+  {
+   "id": "A",
+   "label": "30x50 ft",
+   "w": 9.144,
+   "d": 15.24,
+   "share": 50
+  },
+  {
+   "id": "B",
+   "label": "25x50 ft",
+   "w": 7.62,
+   "d": 15.24,
+   "share": 30
+  },
+  {
+   "id": "C",
+   "label": "40x60 ft",
+   "w": 12.192,
+   "d": 18.288,
+   "share": 20
+  }
+ ],
+ "targetPlots": null,
+ "amenities": [
+  {
+   "priority": 5,
+   "id": "park",
+   "kind": "park",
+   "name": "Gardens",
+   "pct": 6,
+   "area": null
+  },
+  {
+   "priority": 4,
+   "id": "clubhouse",
+   "kind": "clubhouse",
+   "name": "Clubhouse",
+   "pct": 0.6,
+   "area": null
+  },
+  {
+   "priority": 3,
+   "id": "commercial",
+   "kind": "commercial",
+   "name": "Commercial",
+   "pct": null,
+   "area": null,
+   "auto": true
+  },
+  {
+   "priority": 3,
+   "id": "kids",
+   "kind": "kids",
+   "name": "Kids play area",
+   "pct": 0.3,
+   "area": null
+  },
+  {
+   "priority": 3,
+   "id": "utility",
+   "kind": "utility",
+   "name": "STP / utility",
+   "area": null,
+   "auto": true
+  },
+  {
+   "priority": 2,
+   "id": "temple",
+   "kind": "temple",
+   "name": "Temple",
+   "pct": 0.25,
+   "area": null
+  },
+  {
+   "priority": 2,
+   "id": "sports",
+   "kind": "sports",
+   "name": "Sports court",
+   "pct": 0.8,
+   "area": null
+  },
+  {
+   "priority": 2,
+   "id": "community",
+   "kind": "community",
+   "name": "Community hall",
+   "pct": 0.35,
+   "area": null
+  },
+  {
+   "id": "substation",
+   "kind": "substation",
+   "name": "Electrical substation",
+   "area": null,
+   "priority": 3,
+   "auto": true
+  }
+ ],
+ "roads": {
+  "main": 12,
+  "street": 9,
+  "lane": 9,
+  "auto": true
+ },
+ "boundarySetback": 0.6,
+ "profile": "MP",
+ "greenMinPct": 10,
+ "options": {
+  "variants": 6,
+  "preferEastFacing": true,
+  "runPlots": 12
+ },
+ "context": {
+  "roads": []
+ }
+}

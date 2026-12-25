@@ -1,0 +1,17 @@
+name: Something is wrong
+description: The app does not work, or a layout looks wrong
+labels: [bug]
+body:
+  - type: markdown
+    attributes: { value: "Everything here is public. Please do not attach a client's drawing or data." }
+  - type: textarea
+    id: what
+    attributes: { label: What happened, description: What did you do, what did you expect, and what did you get? A picture helps. }
+    validations: { required: true }
+  - type: textarea
+    id: land
+    attributes: { label: The land, description: "Size and rough shape, state, number of gates, plot sizes" }
+  - type: input
+    id: version
+    attributes: { label: Version, placeholder: "0.1.0, Chrome 140, Windows 11" }
+    validations: { required: true }
